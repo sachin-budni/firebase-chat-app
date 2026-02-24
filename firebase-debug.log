@@ -1,0 +1,72 @@
+[debug] [2026-02-24T18:05:58.980Z] ----------------------------------------------------------------------
+[debug] [2026-02-24T18:05:58.991Z] Command:       C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-02-24T18:05:58.991Z] CLI Version:   15.7.0
+[debug] [2026-02-24T18:05:58.991Z] Platform:      win32
+[debug] [2026-02-24T18:05:58.991Z] Node Version:  v22.16.0
+[debug] [2026-02-24T18:05:58.991Z] Time:          Tue Feb 24 2026 23:35:58 GMT+0530 (India Standard Time)
+[debug] [2026-02-24T18:05:58.992Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\sachin\firebase-chat-app
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-02-24T18:07:22.676Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-24T18:07:22.676Z] > authorizing via signed-in user (sachinswapna143@gmail.com)
+[debug] [2026-02-24T18:07:22.678Z] Checked if tokens are valid: false, expires at: 1771952675385
+[debug] [2026-02-24T18:07:22.679Z] Checked if tokens are valid: false, expires at: 1771952675385
+[debug] [2026-02-24T18:07:22.679Z] > refreshing access token with scopes: []
+[debug] [2026-02-24T18:07:22.680Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-02-24T18:07:22.681Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-02-24T18:07:22.943Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-02-24T18:07:22.944Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-02-24T18:07:22.981Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-02-24T18:07:23.826Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-02-24T18:07:23.826Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Hosting Setup
+[debug] [2026-02-24T18:07:25.359Z] Checked if tokens are valid: true, expires at: 1771960041944
+[debug] [2026-02-24T18:07:25.359Z] Checked if tokens are valid: true, expires at: 1771960041944
+[debug] [2026-02-24T18:07:25.359Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/chat-app-9899 [none]
+[debug] [2026-02-24T18:07:25.683Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/chat-app-9899 200
+[debug] [2026-02-24T18:07:25.683Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/chat-app-9899 {"projectId":"chat-app-9899","projectNumber":"337747465761","displayName":"chat-app","name":"projects/chat-app-9899","resources":{"hostingSite":"chat-app-9899","realtimeDatabaseInstance":"chat-app-9899-default-rtdb"},"state":"ACTIVE","etag":"1_2afcbbab-a6a4-478e-9be1-a38987c7cd83"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Detected a .git folder at C:\sachin\firebase-chat-app 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=804248536&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-02-24T18:08:05.948Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2026-02-24T18:08:05.948Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2026-02-24T18:08:07.245Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2026-02-24T18:08:07.245Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2026-02-24T18:08:07.250Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2026-02-24T18:08:07.722Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2026-02-24T18:08:07.722Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"sachin-budni","id":33023021,"node_id":"MDQ6VXNlcjMzMDIzMDIx","avatar_url":"https://avatars.githubusercontent.com/u/33023021?v=4","gravatar_id":"","url":"https://api.github.com/users/sachin-budni","html_url":"https://github.com/sachin-budni","followers_url":"https://api.github.com/users/sachin-budni/followers","following_url":"https://api.github.com/users/sachin-budni/following{/other_user}","gists_url":"https://api.github.com/users/sachin-budni/gists{/gist_id}","starred_url":"https://api.github.com/users/sachin-budni/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/sachin-budni/subscriptions","organizations_url":"https://api.github.com/users/sachin-budni/orgs","repos_url":"https://api.github.com/users/sachin-budni/repos","events_url":"https://api.github.com/users/sachin-budni/events{/privacy}","received_events_url":"https://api.github.com/users/sachin-budni/received_events","type":"User","user_view_type":"private","site_admin":false,"name":null,"company":null,"blog":"","location":null,"email":null,"hireable":null,"bio":null,"twitter_username":null,"notification_email":null,"public_repos":79,"public_gists":0,"followers":1,"following":4,"created_at":"2017-10-23T09:29:06Z","updated_at":"2026-02-24T15:56:07Z","private_gists":0,"total_private_repos":4,"owned_private_repos":4,"disk_usage":325789,"collaborators":2,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as sachin-budni 
+[info] 
